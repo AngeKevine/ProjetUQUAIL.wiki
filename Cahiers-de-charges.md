@@ -1,5 +1,3 @@
-# Cahiers des charges
-
 ## Contenu
 1. Contexte du projet
 2. Objectifs du projet
